@@ -1,5 +1,5 @@
 
-  # Interactive Valentine Proposal Website
+  # Interactive Website
 
   ## Running the code
 
